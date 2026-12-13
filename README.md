@@ -1,5 +1,6 @@
 # MusicCSV Exporter
 
+"Spotify and TuneMyMusic make my life hell and CV better"
 A desktop app for Windows, macOS and Linux that scans the music on your computer and
 exports a CSV file you can upload to [TuneMyMusic](https://www.tunemymusic.com/transfer/csv-to-spotify),
 which then recreates your music as a playlist (or Liked Songs) in **Spotify**.
