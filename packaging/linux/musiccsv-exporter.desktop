@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MusicCSV Exporter
+Comment=Export your local music library as a CSV for TuneMyMusic
+Exec=/opt/MusicCSVExporter/MusicCSVExporter %F
+Icon=musiccsv-exporter
+Terminal=false
+Categories=AudioVideo;Audio;Utility;
+MimeType=audio/mpeg;audio/flac;audio/mp4;audio/x-wav;audio/aac;audio/ogg;
